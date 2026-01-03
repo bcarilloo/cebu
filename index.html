@@ -1,0 +1,368 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Bianca Nikole Carillo | Cebu–Bohol Educational Trip</title>
+
+<style>
+/* RESET */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* BODY BACKGROUND */
+body {
+    font-family: 'Segoe UI', Tahoma, sans-serif;
+    color: #e0e0e0;
+    background-image:
+        linear-gradient(rgba(0,0,0,0.8), rgba(0,0,0,0.8)),
+        url("bg.avif");
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+}
+
+/* HEADER */
+header {
+    background: rgba(0,0,0,0.6);
+    text-align: center;
+    padding: 60px 20px;
+}
+header h1 {
+    font-size: 2.3rem;
+    color: #ffffff;
+}
+header p {
+    color: #bbbbbb;
+    margin-top: 10px;
+}
+
+/* PROFILE PICTURE */
+.profile-pic {
+    width: 160px;
+    height: 160px;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 4px solid #444;
+    margin-bottom: 20px;
+}
+
+/* NAVIGATION */
+nav {
+    background-color: rgba(0,0,0,0.7);
+    padding: 15px;
+    text-align: center;
+}
+nav a {
+    color: #cccccc;
+    margin: 0 15px;
+    text-decoration: none;
+    font-weight: 500;
+    cursor: pointer;
+}
+nav a.active,
+nav a:hover {
+    color: #ffffff;
+}
+
+/* SECTIONS */
+section {
+    background-color: rgba(20,20,20,0.92);
+    margin: 35px auto;
+    padding: 35px;
+    width: 85%;
+    border-radius: 18px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.7);
+    overflow: hidden;
+    max-height: 0;
+    opacity: 0;
+    transition: max-height 0.5s ease, opacity 0.5s ease;
+}
+section.active {
+    max-height: 5000px;
+    opacity: 1;
+}
+
+/* HEADINGS */
+h2 {
+    color: #ffffff;
+    border-left: 4px solid #555;
+    padding-left: 12px;
+    margin-bottom: 15px;
+}
+
+/* TEXT */
+p, li {
+    line-height: 1.7;
+    color: #d0d0d0;
+    margin-bottom: 20px;
+}
+
+/* HOME CENTER */
+#home {
+    text-align: center;
+}
+
+/* GALLERY */
+.gallery {
+    display: flex;
+    gap: 25px;
+    flex-wrap: wrap;
+    justify-content: center;
+    margin-top: 20px;
+}
+.gallery figure {
+    width: 230px;
+    background-color: #121212;
+    padding: 12px;
+    border-radius: 15px;
+}
+.gallery img {
+    width: 100%;
+    height: 150px;
+    object-fit: cover;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: transform 0.2s ease;
+}
+.gallery img:hover {
+    transform: scale(1.05);
+}
+
+/* CERTIFICATE */
+.certificate-box {
+    text-align: center;
+}
+.certificate-box img {
+    width: 320px;
+    margin-top: 15px;
+    border-radius: 12px;
+    border: 1px solid #333;
+    cursor: pointer;
+}
+
+/* FOOTER */
+footer {
+    background-color: rgba(0,0,0,0.8);
+    text-align: center;
+    padding: 18px;
+    color: #888888;
+    margin-top: 40px;
+}
+
+/* LIGHTBOX */
+.lightbox {
+    position: fixed;
+    inset: 0;
+    background: rgba(0,0,0,0.9);
+    display: none;
+    align-items: center;
+    justify-content: center;
+    z-index: 9999;
+}
+.lightbox img {
+    max-width: 90%;
+    max-height: 90%;
+    border-radius: 12px;
+    cursor: zoom-out;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <img src="profile.jpg" class="profile-pic">
+    <h1>Hello, I’m Bianca Nikole Carillo 🌿</h1>
+    <p>3rd Year BSIT Student | Holy Cross of Davao College</p>
+</header>
+
+<nav>
+    <a class="nav-link active" data-section="home">Home</a>
+    <a class="nav-link" data-section="about">About</a>
+    <a class="nav-link" data-section="learnings">Learnings</a>
+    <a class="nav-link" data-section="gallery">Cebu-Bohol</a>
+    <a class="nav-link" data-section="journal">Journal</a>
+    <a class="nav-link" data-section="certificate">Certificates</a>
+    <a class="nav-link" data-section="soccer">Soccer</a>
+</nav>
+
+<section id="home" class="active">
+    <h2>Welcome to My Portfolio</h2>
+    <p>Here you can explore moments that capture who I am.</p>
+
+    <div class="gallery">
+        <figure><img src="airport.jpg"></figure>
+        <figure><img src="cebu1.jpg"></figure>
+        <figure><img src="soccer3.jpg"></figure>
+        <figure><img src="cebu25.jpg"></figure>
+        <figure><img src="cert2.jpg"></figure>
+        <figure><img src="cebu16.jpg"></figure>
+        <figure><img src="cebb.jpg"></figure>
+        <figure><img src="cebu3.jpg"></figure>
+        <figure><img src="cebu2.jpg"></figure>
+        <figure><img src="soccer8.jpg"></figure>
+        <figure><img src="soccer5.jpg"></figure>
+        <figure><img src="cert3.png"></figure>
+        <figure><img src="cebu32.jpg"></figure>
+        <figure><img src="soccer4.jpg"></figure>
+        <figure><img src="cert1.jpg"></figure>
+    </div>
+</section>
+
+
+<section id="about">
+    <h2>About Me</h2>
+    <p>Hi! I’m <strong>Bianca Nikole Carillo</strong>, a 3rd year Bachelor of Science in Information Technology student. I am passionate about learning through real-life experiences that allow me to grow both academically and personally.</p>
+  <p>Aside from academics, I have work experience as a <strong>Licensed D Football Coach</strong>, where coaching has strengthened my leadership skills, discipline, and ability to guide and motivate others—qualities that I believe are essential both in sports and in the IT field.</p>
+  <p>Soccer plays a major role in my life. I have had the opportunity to travel to different countries to compete, which exposed me to diverse cultures and challenges. These experiences taught me perseverance, confidence, and effective communication while balancing my responsibilities as a student-athlete.</p>
+  <p>Other than that, this Cebu–Bohol educational trip played a significant role in enhancing my understanding of teamwork, responsibility, and adaptability. It helped me see how learning extends beyond the classroom and into real-world environments.</p>
+</section>
+</section>
+
+<section id="learnings">
+     <h2>My Learnings:</h2>
+    <p>I am a student who values learning through real-world experiences. Beyond academics, I’ve worked as a Licensed D Football Coach, which strengthened my leadership, discipline, and ability to motivate others. As a 3rd-year Information Technology student at Holy Cross of Davao College, I am eager to grow both academically and personally, embracing opportunities to develop new skills and face challenges. I am passionate about applying what I learn in practical settings, whether through teamwork, problem-solving, or exploring innovative solutions. Experiences like competing in soccer tournaments and participating in educational trips have taught me perseverance, adaptability, and effective communication—qualities that I bring to every aspect of my studies and personal growth.</p>
+</section>
+
+<section id="gallery">
+    <h2>Educational Trip</h2>
+    <div class="gallery">
+        <figure><img src="cebu2.jpg"></figure>
+        <figure><img src="cebu3.jpg"></figure>
+        <figure><img src="cebu7.jpg"></figure>
+        <figure><img src="cebu4.jpg"></figure>
+        <figure><img src="cebu5.jpg"></figure>
+        <figure><img src="cebu6.jpg"></figure>
+         <figure><img src="cebu8.jpg"></figure>
+        <figure><img src="cebu9.jpg"></figure>
+        <figure><img src="cebu10.jpg"></figure>
+        <figure><img src="cebu11.jpg"></figure>
+        <figure><img src="cebu12.jpg"></figure>
+        <figure><img src="cebu13.jpg"></figure>
+        <figure><img src="cebu14.jpg"></figure>
+        <figure><img src="cebu15.jpg"></figure>
+        <figure><img src="cebu16.jpg"></figure>
+        <figure><img src="cebu17.jpg"></figure>
+        <figure><img src="cebu18.jpg"></figure>
+        <figure><img src="cebu19.jpg"></figure>
+        <figure><img src="cebu20.jpg"></figure>
+        <figure><img src="cebu21.jpg"></figure>
+        <figure><img src="cebu22.jpg"></figure>
+        <figure><img src="cebu23.jpg"></figure>
+        <figure><img src="cebu24.jpg"></figure>
+        <figure><img src="cebu25.jpg"></figure>
+        <figure><img src="cebu26.jpg"></figure>
+        <figure><img src="cebu27.jpg"></figure>
+        <figure><img src="cebu28.jpg"></figure>
+        <figure><img src="cebu29.jpg"></figure>
+           <figure><img src="cebu30.jpg"></figure>
+           <figure><img src="cebu32.jpg"></figure>
+
+
+    </div>
+</section>
+
+<section id="journal">
+    <h2>Journal</h2>
+    <p>My Journal from Various Companies</p>
+    <div class="journal">
+        <figure><img src="j1.jpg" alt="cert1"></figure>
+        <figure><img src="j2.jpg" alt="cert2"></figure>
+        <figure><img src="j3.jpg" alt="cert3"></figure> 
+        <figure><img src="j4.jpg" alt="cert1"></figure>
+        <figure><img src="j5.jpg" alt="cert2"></figure>
+    </div>
+</section>
+
+<section id="certificate">
+    <h2>Certificates</h2>
+    <p>This section includes my certificates for achievements and participation.</p>
+    <div class="certificate-box">
+        <figure><img src="cert1.jpg" alt="cert1"></figure>
+        <figure><img src="cert2.jpg" alt="cert2"></figure>
+        <figure><img src="cert3.png" alt="cert3"></figure> <!-- new certificate image -->
+        <figure><img src="cert.jpg" alt="cert3"></figure>
+    </div>
+</section>
+
+
+<section id="soccer">
+    <h2>Soccer Moments ⚽</h2>
+    <div class="gallery">
+        <figure><img src="soccer1.jpg"></figure>
+        <figure><img src="soccer2.jpg"></figure>
+        <figure><img src="soccer3.jpg"></figure>
+        <figure><img src="soccer4.jpg"></figure>
+        <figure><img src="soccer5.jpg"></figure>
+        <figure><img src="soccer6.jpg"></figure>
+        <figure><img src="soccer7.jpg"></figure>
+        <figure><img src="soccer8.jpg"></figure>
+        <figure><img src="soccer9.jpg"></figure>
+        <figure><img src="soccer10.jpg"></figure>
+        <figure><img src="soccer11.jpg"></figure>
+        <figure><img src="soccer12.jpg"></figure>
+        <figure><img src="soccer13.jpg"></figure>
+        <figure><img src="soccer14.jpg"></figure>
+        <figure><img src="soccer15.jpg"></figure>
+        <figure><img src="soccer16.jpg"></figure>
+        <figure><img src="soccer17.jpg"></figure>
+        <figure><img src="soccer18.jpg"></figure>
+        <figure><img src="soccer19.jpg"></figure>
+        <figure><img src="soccer20.jpg"></figure>
+        <figure><img src="soccer21.jpg"></figure>
+        <figure><img src="soccer22.jpg"></figure>
+            <figure><img src="soccer23.jpg"></figure>
+        <figure><img src="soccer24.jpg"></figure>
+        <figure><img src="soccer25.jpg"></figure>
+       
+
+    </div>
+</section>
+
+<footer>
+    <p>© 2025 | Bianca Nikole Carillo | biancanikole.carillo@hcdc.edu.ph |+639284362937 </p>
+</footer>
+
+<!-- LIGHTBOX -->
+<div class="lightbox" id="lightbox">
+    <img id="lightbox-img">
+</div>
+
+<script>
+/* NAVIGATION */
+const links = document.querySelectorAll(".nav-link");
+const sections = document.querySelectorAll("section");
+
+links.forEach(link => {
+    link.onclick = () => {
+        links.forEach(l => l.classList.remove("active"));
+        sections.forEach(s => s.classList.remove("active"));
+        link.classList.add("active");
+        document.getElementById(link.dataset.section).classList.add("active");
+    };
+});
+
+/* LIGHTBOX */
+const lightbox = document.getElementById("lightbox");
+const lightboxImg = document.getElementById("lightbox-img");
+
+document.querySelectorAll("img").forEach(img => {
+    if (!img.classList.contains("profile-pic")) {
+        img.onclick = () => {
+            lightboxImg.src = img.src;
+            lightbox.style.display = "flex";
+        };
+    }
+});
+
+lightbox.onclick = () => {
+    lightbox.style.display = "none";
+};
+</script>
+
+</body>
+</html>

@@ -1,0 +1,225 @@
+/* RESET */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* BODY BACKGROUND */
+body {
+    font-family: 'Segoe UI', Tahoma, sans-serif;
+    color: #e0e0e0;
+    background-image:
+        linear-gradient(rgba(0,0,0,0.8), rgba(0,0,0,0.8)),
+        url("bg.avif");
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+}
+
+/* HEADER */
+header {
+    background: rgba(0,0,0,0.6);
+    text-align: center;
+    padding: 60px 20px;
+}
+header h1 {
+    font-size: 2.3rem;
+    color: #ffffff;
+}
+header p {
+    color: #bbbbbb;
+    margin-top: 10px;
+}
+
+/* PROFILE PICTURE */
+.profile-pic {
+    width: 160px;
+    height: 160px;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 4px solid #444;
+    margin-bottom: 20px;
+}
+
+/* NAVIGATION */
+nav {
+    background-color: rgba(0,0,0,0.7);
+    padding: 15px;
+    text-align: center;
+}
+nav a {
+    color: #cccccc;
+    margin: 0 15px;
+    text-decoration: none;
+    font-weight: 500;
+    cursor: pointer;
+}
+nav a:hover,
+nav a.active {
+    color: #ffffff;
+}
+
+/* SECTIONS */
+section {
+    background-color: rgba(20,20,20,0.92);
+    margin: 35px auto;
+    padding: 35px;
+    width: 85%;
+    border-radius: 18px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.7);
+    transition: max-height 0.5s ease, opacity 0.5s ease;
+    overflow: hidden;
+    max-height: 0;
+    opacity: 0;
+    scroll-margin-top: 90px;
+}
+section.active {
+    max-height: 3000px;
+    opacity: 1;
+}
+
+/* HEADINGS */
+h2 {
+    color: #ffffff;
+    border-left: 4px solid #555;
+    padding-left: 12px;
+    margin-bottom: 15px;
+}
+
+/* TEXT */
+p, li {
+    line-height: 1.7;
+    color: #d0d0d0;
+    margin-bottom: 20px;
+}
+
+/* GALLERY */
+.gallery {
+    display: flex;
+    gap: 25px;
+    flex-wrap: wrap;
+    margin-top: 20px;
+    justify-content: center;
+}
+.gallery figure {
+    width: 230px;
+    background-color: #121212;
+    padding: 12px;
+    border-radius: 15px;
+}
+.gallery img {
+    width: 100%;
+    height: 150px;
+    object-fit: cover;
+    border-radius: 10px;
+    cursor: pointer;
+}
+figcaption {
+    margin-top: 10px;
+    font-size: 0.85em;
+    color: #aaaaaa;
+}
+
+/* ===== JOURNAL SECTION FIX ===== */
+.journal {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: 25px;
+    margin-top: 25px;
+}
+
+.journal figure {
+    background-color: #121212;
+    padding: 14px;
+    border-radius: 16px;
+    box-shadow: 0 8px 22px rgba(0,0,0,0.6);
+}
+
+.journal img {
+    width: 100%;
+    height: 320px;
+    object-fit: cover;
+    border-radius: 12px;
+    cursor: pointer;
+    transition: transform 0.25s ease;
+}
+
+.journal img:hover {
+    transform: scale(1.05);
+}
+
+/* CERTIFICATE */
+.certificate-box {
+    text-align: center;
+}
+.certificate-box img {
+    width: 320px;
+    margin-top: 15px;
+    border-radius: 12px;
+    border: 1px solid #333;
+    cursor: pointer;
+}
+.caption {
+    margin-top: 8px;
+    color: #999999;
+    font-style: italic;
+}
+
+/* FOOTER */
+footer {
+    background-color: rgba(0,0,0,0.8);
+    text-align: center;
+    padding: 18px;
+    color: #888888;
+    margin-top: 40px;
+}
+
+/* SMOOTH SCROLL */
+html {
+    scroll-behavior: smooth;
+}
+
+/* ABOUT SECTION SPECIFIC */
+#about p {
+    line-height: 1.9;
+    margin-bottom: 20px;
+}
+#about p:last-child {
+    margin-bottom: 0;
+}
+#about {
+    margin-top: 10px;
+}
+
+/* HOME CONTENT CENTER */
+#home .home-content {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    margin-bottom: 25px;
+}
+#home .home-content h2 {
+    margin-top: 15px;
+    margin-bottom: 10px;
+}
+#home .home-content p {
+    max-width: 600px;
+}
+
+/* ===== LIGHTBOX ===== */
+.lightbox {
+    position: fixed;
+    inset: 0;
+    background: rgba(0,0,0,0.9);
+    display: none;
+    align-items: center;
+    justify-content: center;
+    z-index: 9999;
+}
+.lightbox img {
+    max-width: 90%;
+    max-height: 90%;
+    border-radius: 12px;
+}
